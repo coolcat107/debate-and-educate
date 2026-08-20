@@ -1,0 +1,584 @@
+/* =========================
+   DEBATE & EDUCATE
+   Main Styles
+========================= */
+
+
+/* ---------- COLORS ---------- */
+
+:root {
+    --blue: #5CA3F6;
+    --dark-blue: #1765B5;
+    --light-blue: #EAF4FF;
+    --white: #FFFFFF;
+    --black: #111111;
+    --gray: #666666;
+    --light-gray: #F5F7FA;
+}
+
+
+/* ---------- GENERAL ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--black);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* ---------- NAVIGATION ---------- */
+
+header {
+    width: 100%;
+    background: white;
+}
+
+
+nav {
+    max-width: 1300px;
+    margin: auto;
+    padding: 20px 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+
+.logo img {
+    width: 75px;
+}
+
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+.nav-links a:hover {
+    color: var(--dark-blue);
+}
+
+
+.nav-button {
+    background: var(--black);
+    color: white;
+
+    padding: 13px 22px;
+    border-radius: 50px;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+/* ---------- HERO ---------- */
+
+.hero {
+    min-height: 700px;
+
+    background: var(--blue);
+
+    padding: 100px max(40px, 7vw);
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 80px;
+}
+
+
+.hero-text {
+    max-width: 800px;
+}
+
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+
+.hero h1 {
+    font-size: clamp(60px, 8vw, 120px);
+    line-height: 0.92;
+    letter-spacing: -5px;
+    margin-bottom: 35px;
+}
+
+
+.hero-description {
+    max-width: 600px;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 35px;
+}
+
+
+.primary-button {
+    display: inline-block;
+
+    background: var(--black);
+    color: white;
+
+    padding: 16px 26px;
+
+    border-radius: 50px;
+
+    font-weight: 700;
+}
+
+
+.primary-button:hover {
+    transform: translateY(-2px);
+}
+
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+}
+
+
+.hero-image img {
+    width: min(400px, 80%);
+}
+
+
+/* ---------- ABOUT ---------- */
+
+.about {
+    max-width: 1000px;
+    margin: auto;
+
+    padding: 140px 40px;
+}
+
+
+.about h2,
+.section-heading h2,
+.testimonials h2,
+.legislation h2,
+.get-involved h2 {
+    font-size: clamp(45px, 6vw, 80px);
+    line-height: 1;
+    letter-spacing: -3px;
+
+    margin-bottom: 35px;
+}
+
+
+.about > p:last-child {
+    max-width: 750px;
+
+    font-size: 22px;
+    color: var(--gray);
+}
+
+
+/* ---------- PROGRAMS ---------- */
+
+.programs {
+    padding: 120px max(40px, 7vw);
+
+    background: var(--light-gray);
+}
+
+
+.section-heading {
+    max-width: 850px;
+    margin-bottom: 70px;
+}
+
+
+.program-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 20px;
+}
+
+
+.program-card {
+    background: white;
+
+    padding: 45px;
+
+    min-height: 300px;
+
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.program-number {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+.program-card h3 {
+    font-size: 30px;
+    line-height: 1.1;
+}
+
+
+.program-card p {
+    color: var(--gray);
+}
+
+
+/* ---------- IMPACT ---------- */
+
+.impact {
+    padding: 140px max(40px, 7vw);
+
+    background: var(--black);
+    color: white;
+}
+
+
+.impact .eyebrow {
+    color: var(--blue);
+}
+
+
+.stats-grid {
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 20px;
+}
+
+
+.stat {
+    padding: 20px 0;
+}
+
+
+.stat strong {
+    display: block;
+
+    font-size: clamp(45px, 5vw, 75px);
+
+    line-height: 1;
+
+    color: var(--blue);
+
+    margin-bottom: 15px;
+}
+
+
+.stat span {
+    font-size: 16px;
+    color: #CCCCCC;
+}
+
+
+/* ---------- TESTIMONIALS ---------- */
+
+.testimonials {
+    padding: 140px max(40px, 7vw);
+}
+
+
+.testimonial-placeholder {
+    background: var(--light-blue);
+
+    padding: 60px;
+
+    border-radius: 25px;
+
+    color: var(--gray);
+}
+
+
+/* ---------- LEADERSHIP ---------- */
+
+.leadership {
+    padding: 140px max(40px, 7vw);
+
+    background: var(--light-gray);
+}
+
+
+.leadership-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+.person-card {
+    background: white;
+
+    border-radius: 25px;
+
+    overflow: hidden;
+}
+
+
+.person-card > img {
+    width: 100%;
+    height: 420px;
+
+    object-fit: cover;
+}
+
+
+.person-info {
+    padding: 30px;
+}
+
+
+.person-title {
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: 700;
+
+    color: var(--dark-blue);
+
+    margin-bottom: 8px;
+}
+
+
+.person-info h3 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+
+.coming-soon {
+    color: var(--gray);
+}
+
+
+/* ---------- LEGISLATION ---------- */
+
+.legislation {
+    padding: 140px max(40px, 7vw);
+
+    background: var(--blue);
+}
+
+
+.legislation > p:not(.eyebrow) {
+    max-width: 700px;
+
+    font-size: 20px;
+}
+
+
+.coming-soon-badge {
+    display: inline-block;
+
+    margin-top: 30px;
+
+    background: black;
+    color: white;
+
+    padding: 12px 20px;
+
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* ---------- GET INVOLVED ---------- */
+
+.get-involved {
+    padding: 150px max(40px, 7vw);
+
+    text-align: center;
+}
+
+
+.get-involved > p:not(.eyebrow) {
+    max-width: 650px;
+
+    margin: 0 auto 35px;
+
+    color: var(--gray);
+
+    font-size: 19px;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+footer {
+    background: var(--black);
+    color: white;
+
+    padding: 70px max(40px, 7vw) 30px;
+}
+
+
+.footer-main {
+    display: flex;
+    justify-content: space-between;
+
+    gap: 60px;
+
+    padding-bottom: 70px;
+}
+
+
+.footer-brand {
+    max-width: 400px;
+}
+
+
+.footer-brand img {
+    width: 90px;
+
+    margin-bottom: 20px;
+}
+
+
+.footer-brand p {
+    color: #BBBBBB;
+}
+
+
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+.footer-contact h3 {
+    margin-bottom: 10px;
+}
+
+
+.footer-contact a {
+    color: #BBBBBB;
+}
+
+
+.footer-contact a:hover {
+    color: var(--blue);
+}
+
+
+.footer-bottom {
+    border-top: 1px solid #333333;
+
+    padding-top: 25px;
+
+    display: flex;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    color: #888888;
+
+    font-size: 13px;
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 800px) {
+
+    nav {
+        padding: 18px 20px;
+    }
+
+
+    .nav-links {
+        display: none;
+    }
+
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        padding: 80px 25px;
+
+        gap: 50px;
+    }
+
+
+    .hero h1 {
+        font-size: 60px;
+
+        letter-spacing: -3px;
+    }
+
+
+    .hero-description {
+        font-size: 18px;
+    }
+
+
+    .program-grid,
+    .leadership-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+
+    .person-card > img {
+        height: 450px;
+    }
+
+
+    .footer-main,
+    .footer-bottom {
+        flex-direction: column;
+    }
+
+}
